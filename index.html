@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FINGERLAB.ID — Katalog Resmi Sarung Jempol Gaming</title>
+  <title>SARJEM CUSTOME LUCKY — Katalog Resmi Sarung Jempol Gaming</title>
   <style>
+
     *,
     *::before,
     *::after {
@@ -477,7 +478,7 @@
       z-index: 2;
       font-size: 0.68rem;
       font-weight: 800;
-      text-transform: uppercase;
+      text-transform: none;
       letter-spacing: 0.06em;
       padding: 3px 8px;
       border-radius: var(--radius-sm);
@@ -1294,99 +1295,104 @@
         background-color: #f4f4f5;
       }
     }
-  </style>
-</head>
-<body>
+  
+:root{--accent-crimson:#f04454;--accent-crimson-hover:#ff7784;--accent-crimson-dark:#35141c;--ink-muted:#a3a0af;--bg-carbon:#101014;--radius-md:16px;--radius-sm:8px}
+body{background:var(--bg-carbon);color:#f7f3fa}
+.topbar{background:rgba(19,18,24,.84);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.topbar-brand{font-style:italic;letter-spacing:-.065em;font-size:1.35rem}
+.topbar-brand span{color:#f04454}
+.collection{padding-top:clamp(26px,5vw,64px)}
+.mast{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:23px}
+.mast-brand{font-weight:800;font-size:.83rem;line-height:1.8}
+.mast-brand span,.feature small{display:block;font-size:.67rem;letter-spacing:.13em}
+.mast-brand span{color:#bdb7c7;font-weight:550}
+.mast h1{font-size:clamp(2.4rem,5.7vw,5rem);line-height:.96;letter-spacing:-.07em;font-weight:580}
+.mast h1 span{color:#ec344a}
+.duo{display:grid;grid-template-columns:1.18fr 1fr;gap:12px}
+.feature{position:relative;display:block;overflow:hidden;isolation:isolate;border-radius:15px;border:1px solid #504c58;height:clamp(255px,31vw,405px);background:#17151d}
+.feature img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;transition:transform .6s}
+.feature:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 47%,rgba(8,7,13,.87));pointer-events:none}
+.feature div,.feature>span{position:absolute;z-index:1;bottom:clamp(14px,2vw,30px)}
+.feature div{left:clamp(16px,2vw,30px)}
+.feature small{color:#fff;font-weight:700}
+.feature h2{font-size:clamp(1.6rem,3.3vw,3.2rem);line-height:1.1;letter-spacing:-.055em;font-weight:550;color:white}
+.feature>span{right:16px;border:1px solid #ffffff68;border-radius:50%;padding:7px 12px;background:#19171f85;backdrop-filter:blur(12px)}
+.main-section{padding-top:44px}
+.product-card{scroll-margin-top:90px;transition:border-color .24s,box-shadow .24s;background:linear-gradient(155deg,#212026,#17161b)}
+.product-thumb{height:auto;aspect-ratio:1}
+.product-thumb img{transition:transform .5s}
+.product-card:target,.product-card:focus-within{border-color:#f04454;box-shadow:0 0 0 2px #f8617348}
+.badge-tag,.sku-label{backdrop-filter:blur(14px);background:#19151ecc;color:white;border:1px solid #ffffff40}
+.btn-primary,.btn-primary:hover,.discount-pill,.cart-badge{background:#c3152b;color:#fff}
+.btn,.nav-link,.feature{transition:box-shadow .22s,background-color .22s,border-color .22s,transform .22s}
+.btn:focus-visible,.nav-link:focus-visible,.feature:focus-visible,.form-control:focus-visible{outline:2px solid #ff697a;outline-offset:3px;box-shadow:inset 0 1px 0 #ffffff80}
+@media(hover:hover){.feature:hover img,.product-card:hover .product-thumb img{transform:scale(1.035)}
+.btn:hover,.nav-link:hover,.feature:hover>span{background:linear-gradient(115deg,#54252be8,#301c21e6);color:#fff;backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 #ffffff65,0 5px 20px #08050b36}
+.product-card:hover{border-color:#655870}}
+.btn:active,.nav-link:active,.feature:active{transform:scale(.98);box-shadow:inset 0 0 15px #ff9aa640}
+@media(max-width:650px){.mast{display:block}.mast h1{margin-top:15px}.duo{grid-template-columns:1fr 1fr;gap:7px}.feature{height:clamp(174px,42vw,230px)}.feature div{left:10px;bottom:10px}.feature>span{display:none}.feature small{font-size:.53rem}.feature h2{font-size:clamp(1.13rem,4.8vw,1.65rem)}.topbar-inner{gap:5px;padding:8px 14px}.topbar-nav{gap:2px}.nav-link{padding:5px 7px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
-  <!-- Top Bar -->
-  <div class="top-bar">
-    KATALOG RESMI FINGERLAB INDONESIA &bull; PENGIRIMAN SETIAP HARI DARI JAKARTA PUSAT &bull; GARANSI RESMI 30 HARI
-  </div>
+:root{--accent-crimson:#e6192e;--accent-crimson-hover:#c51426;--accent-crimson-dark:#410d17}
+body{background:#090b12;isolation:isolate}.sky{pointer-events:none;position:fixed;inset:0 0 -930px;z-index:-1;background-color:#090b12;background-image:var(--stars),radial-gradient(ellipse at 18% 34%,#41202e 0,transparent 42%),radial-gradient(ellipse at 85% 67%,#172c42,transparent 46%);background-size:420px 460px,100% 920px,100% 920px}
+.topbar-brand img,.mast-brand img,.footer-brand img{width:48px;height:48px;object-fit:contain}.topbar-brand{background:none;border:0;color:white;gap:7px}.mast-brand,.footer-brand{display:flex;align-items:center;gap:10px}.mast-brand img{width:58px;height:58px}
+.glass-group{position:relative;isolation:isolate}.glass-indicator{position:absolute;top:0;left:0;z-index:-1;pointer-events:none;border:1px solid #ffb4bb58;border-radius:12px;background:linear-gradient(150deg,#ffffff29,#e6192e19 58%,#ffffff13);box-shadow:inset 0 1px 0 #ffffff35,0 4px 15px #07040942;backdrop-filter:blur(12px);transition:transform .32s cubic-bezier(.2,.78,.2,1),width .32s,height .32s,opacity .18s}
+.topbar-nav .nav-link,.topbar-nav .nav-link:hover,.topbar-nav .active{background:transparent;border-color:transparent;box-shadow:none;backdrop-filter:none}
+.socials{display:inline-flex;align-items:center;flex-wrap:wrap}.socials a{padding:9px;display:grid;justify-items:center;gap:4px;font-size:.72rem}.socials svg{width:21px;height:21px}
+.duo{display:flex;gap:0;overflow:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}.duo::-webkit-scrollbar,.photo-track::-webkit-scrollbar{display:none}.duo .feature{flex:0 0 100%;scroll-snap-align:start;height:clamp(278px,35vw,460px);border-radius:18px;background:linear-gradient(115deg,#240e19,#0e1017 52%,#292332)}.feature img{position:absolute;inset:0 0 0 auto;width:62%;height:100%;object-fit:contain}.feature div{bottom:16%;left:5%;max-width:46%}.feature h2{font-size:clamp(2.4rem,7vw,6.5rem);line-height:.94}.feature small{margin-bottom:14px}.feature:after{background:linear-gradient(90deg,#170c16 0%,#160e17b0 31%,transparent 58%)}.feature-tools,.gallery-tools{display:flex;gap:9px;align-items:center;justify-content:flex-end;margin:10px 0}.feature-tools button,.gallery-tools button,.close-detail{background:#211d26;color:#fff;border:1px solid #ffffff36;padding:6px 13px;border-radius:24px;cursor:pointer}.feature-number,.photo-count{font:12px monospace;color:#c5bac2}
+.product-card{cursor:pointer;background:linear-gradient(155deg,#24232aaa,#101016ef);border-radius:16px;position:relative}.product-card:focus,.product-card:focus-within{outline:1px solid #ed3445}.product-info .product-title button{background:none;border:0;text-align:left;color:inherit;font:inherit;cursor:pointer}.fav-toggle{position:absolute;right:12px;top:12px;z-index:2;border:1px solid #ffffff65;border-radius:50%;background:#121018c9;color:white;width:38px;height:38px;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(12px)}.fav-toggle svg{width:21px;height:21px}.fav-toggle[aria-pressed=true]{color:#ff5263}.fav-toggle[aria-pressed=true] svg{fill:currentColor}
+.btn-primary,.btn-primary:hover,.cart-badge,.discount-pill{color:white;background:#bf1428}.topbar-brand span,.price-now{color:#ff4559}
+dialog{margin:auto;width:min(740px,94vw);max-height:88dvh;overflow:auto;background:#14141d;color:#faf7fa;border:1px solid #68606c;border-radius:20px;padding:clamp(16px,3vw,32px)}dialog::backdrop{background:#080811bb;backdrop-filter:blur(8px)}body:has(dialog[open]){overflow:hidden}.detail-head{display:flex;gap:14px;align-items:center;margin-bottom:18px}.detail-cover{width:74px;height:74px;object-fit:cover;border-radius:12px}.detail-name{letter-spacing:-.04em}.close-detail{margin-left:auto;align-self:flex-start}.photo-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.photo-slot{flex:0 0 100%;height:clamp(150px,24vh,235px);display:grid;place-content:center;text-align:center;border:1px dashed #827581;border-radius:14px;background:radial-gradient(ellipse at center,#372630,#191820 74%);scroll-snap-align:start}.photo-slot small{color:#c1b4c0}.detail-description{margin:14px 0}.detail-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.detail-foot button{margin-left:auto}.detail-price{font-size:1.4rem}.history-delete{margin-left:5px}
+@media(max-width:650px){.feature div{max-width:58%;left:5%;bottom:13%}.feature img{width:78%;object-position:right top}.topbar-inner{justify-content:center}.topbar-nav{justify-content:center}.topbar-brand img{width:35px;height:35px}.topbar-brand{font-size:1rem}.feature h2{font-size:clamp(2.4rem,10vw,4rem)}}
+@media(prefers-reduced-motion:reduce){.sky{transform:none!important}.glass-indicator{transition:none}}
+.detail-specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:16px 0 22px}.detail-specs dt{font-size:.72rem;color:#c2b6bf}.detail-specs dd{margin:2px 0 0;font-weight:650}.collection[hidden],.spec-table-section[hidden]{display:none}
+
+.sky{--stars:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22420%22%20height%3D%22460%22%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%22146%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.78%22%2F%3E%3Ccircle%20cx%3D%22189%22%20cy%3D%22343%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22255%22%20cy%3D%22311%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%22295%22%20cy%3D%22190%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.45%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%22435%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.70%22%2F%3E%3Ccircle%20cx%3D%22192%22%20cy%3D%2278%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.31%22%2F%3E%3Ccircle%20cx%3D%22253%22%20cy%3D%2265%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.57%22%2F%3E%3Ccircle%20cx%3D%22259%22%20cy%3D%22139%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.44%22%2F%3E%3Ccircle%20cx%3D%2225%22%20cy%3D%22296%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.33%22%2F%3E%3Ccircle%20cx%3D%2231%22%20cy%3D%22429%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.39%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%22267%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.79%22%2F%3E%3Ccircle%20cx%3D%22416%22%20cy%3D%22299%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%22318%22%20cy%3D%22234%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.41%22%2F%3E%3Ccircle%20cx%3D%22340%22%20cy%3D%22358%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.32%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%22399%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.25%22%2F%3E%3Ccircle%20cx%3D%22302%22%20cy%3D%22137%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.64%22%2F%3E%3Ccircle%20cx%3D%22344%22%20cy%3D%22309%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.78%22%2F%3E%3Ccircle%20cx%3D%22282%22%20cy%3D%22339%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.39%22%2F%3E%3Ccircle%20cx%3D%22398%22%20cy%3D%22373%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.63%22%2F%3E%3Ccircle%20cx%3D%2221%22%20cy%3D%22242%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.57%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%22183%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.59%22%2F%3E%3Ccircle%20cx%3D%22340%22%20cy%3D%22374%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%22157%22%20cy%3D%2255%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2275%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%22405%22%20cy%3D%22423%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%22395%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22272%22%20cy%3D%22255%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.76%22%2F%3E%3Ccircle%20cx%3D%22359%22%20cy%3D%22233%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.72%22%2F%3E%3Ccircle%20cx%3D%22197%22%20cy%3D%2244%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%22105%22%20cy%3D%22433%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.33%22%2F%3E%3Ccircle%20cx%3D%22294%22%20cy%3D%22206%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.56%22%2F%3E%3Ccircle%20cx%3D%22209%22%20cy%3D%22409%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.45%22%2F%3E%3Ccircle%20cx%3D%2226%22%20cy%3D%2295%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.67%22%2F%3E%3Ccircle%20cx%3D%2296%22%20cy%3D%22361%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.61%22%2F%3E%3Ccircle%20cx%3D%22153%22%20cy%3D%22113%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.33%22%2F%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22196%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%22234%22%20cy%3D%22256%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%22279%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.56%22%2F%3E%3Ccircle%20cx%3D%22134%22%20cy%3D%22112%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22200%22%20cy%3D%2279%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22358%22%20cy%3D%22112%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%22212%22%20cy%3D%22102%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.47%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2295%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%22133%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%2277%22%20cy%3D%22354%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.34%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2246%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%22139%22%20cy%3D%22428%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%22173%22%20cy%3D%2272%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%22373%22%20cy%3D%22106%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.78%22%2F%3E%3Ccircle%20cx%3D%2276%22%20cy%3D%22146%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.39%22%2F%3E%3Ccircle%20cx%3D%22246%22%20cy%3D%22227%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.75%22%2F%3E%3Ccircle%20cx%3D%22385%22%20cy%3D%22382%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.71%22%2F%3E%3Ccircle%20cx%3D%22312%22%20cy%3D%22219%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.52%22%2F%3E%3Ccircle%20cx%3D%22294%22%20cy%3D%2236%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%22358%22%20cy%3D%22327%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.57%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%22330%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.68%22%2F%3E%3Ccircle%20cx%3D%22326%22%20cy%3D%22358%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.74%22%2F%3E%3Ccircle%20cx%3D%22334%22%20cy%3D%22118%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.79%22%2F%3E%3Ccircle%20cx%3D%22312%22%20cy%3D%22406%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%22248%22%20cy%3D%22236%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.39%22%2F%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22234%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.62%22%2F%3E%3Ccircle%20cx%3D%22255%22%20cy%3D%2271%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.69%22%2F%3E%3Ccircle%20cx%3D%22183%22%20cy%3D%22170%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%22198%22%20cy%3D%22357%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.41%22%2F%3E%3Ccircle%20cx%3D%22407%22%20cy%3D%22107%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.68%22%2F%3E%3Ccircle%20cx%3D%2293%22%20cy%3D%22191%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.80%22%2F%3E%3Ccircle%20cx%3D%22122%22%20cy%3D%22424%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.53%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2292%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.73%22%2F%3E%3Ccircle%20cx%3D%22403%22%20cy%3D%2279%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.30%22%2F%3E%3Ccircle%20cx%3D%22352%22%20cy%3D%22328%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%22255%22%20cy%3D%22198%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.80%22%2F%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%22430%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.30%22%2F%3E%3Ccircle%20cx%3D%22223%22%20cy%3D%22157%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.28%22%2F%3E%3Ccircle%20cx%3D%22292%22%20cy%3D%22354%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.25%22%2F%3E%3Ccircle%20cx%3D%22294%22%20cy%3D%22224%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.55%22%2F%3E%3Ccircle%20cx%3D%22277%22%20cy%3D%22331%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.23%22%2F%3E%3Ccircle%20cx%3D%22367%22%20cy%3D%22249%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.69%22%2F%3E%3Ccircle%20cx%3D%22147%22%20cy%3D%2255%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%22348%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%22183%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.27%22%2F%3E%3Ccircle%20cx%3D%22169%22%20cy%3D%2221%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.74%22%2F%3E%3Ccircle%20cx%3D%22164%22%20cy%3D%2294%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.58%22%2F%3E%3Ccircle%20cx%3D%22104%22%20cy%3D%22166%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.46%22%2F%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%225%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%2253%22%20cy%3D%22102%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.36%22%2F%3E%3Ccircle%20cx%3D%22396%22%20cy%3D%22203%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.74%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%22155%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22342%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.37%22%2F%3E%3Ccircle%20cx%3D%22203%22%20cy%3D%22311%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.68%22%2F%3E%3Ccircle%20cx%3D%22320%22%20cy%3D%22364%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.50%22%2F%3E%3Ccircle%20cx%3D%22293%22%20cy%3D%22210%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.60%22%2F%3E%3Ccircle%20cx%3D%22235%22%20cy%3D%22190%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22325%22%20cy%3D%22426%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.70%22%2F%3E%3Ccircle%20cx%3D%22267%22%20cy%3D%22417%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.48%22%2F%3E%3Ccircle%20cx%3D%22296%22%20cy%3D%2291%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.26%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%22236%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.29%22%2F%3E%3Ccircle%20cx%3D%22322%22%20cy%3D%22421%22%20r%3D%221%22%20fill%3D%22white%22%20opacity%3D%220.78%22%2F%3E%3Ccircle%20cx%3D%22335%22%20cy%3D%22257%22%20r%3D%221.3%22%20fill%3D%22white%22%20opacity%3D%220.35%22%2F%3E%3Ccircle%20cx%3D%22390%22%20cy%3D%225%22%20r%3D%220.8%22%20fill%3D%22white%22%20opacity%3D%220.40%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%22200%22%20r%3D%220.55%22%20fill%3D%22white%22%20opacity%3D%220.30%22%2F%3E%3C%2Fsvg%3E")}
+
+.photo-slot{margin:0;display:grid;grid-template-rows:minmax(0,1fr) auto;place-content:stretch;height:min(50dvh,440px);border:1px solid #47434b;background:#101017;overflow:hidden}
+.photo-slot img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+.photo-slot figcaption{padding:6px;color:#ded9e0;font-size:.8rem;background:#1d1920}
+#catalog-pages:not([hidden]){display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:0 0 40px}
+.product-grid:has(+ #catalog-pages:not([hidden])){margin-bottom:22px}
+#catalog-pages button{min-width:40px;min-height:40px;border-radius:12px;background:#231e26;color:white;border:1px solid #514750;cursor:pointer}
+#catalog-pages button[aria-current=page]{background:#b01628;border-color:#ff6374;font-weight:700}
+#catalog-pages button:disabled{opacity:.4;cursor:default}
+.catalog-toolbar h2{scroll-margin-top:120px}
+</style>
+</head>
+<body><div class="sky" aria-hidden="true"></div><dialog id="detail" aria-labelledby="detail-heading"><div class="detail-head"><img class="detail-cover" alt=""><div><small class="detail-series"></small><h2 class="detail-name" id="detail-heading"></h2></div><button class="close-detail" aria-label="Tutup detail">✕</button></div><div class="photo-track" tabindex="0" aria-label="Galeri foto detail"><figure class="photo-slot"><img><figcaption>Foto produk</figcaption></figure><figure class="photo-slot"><img><figcaption>Saat dipakai</figcaption></figure></div><div class="gallery-tools"><span class="photo-count">1 / 2</span><button data-photo="0" aria-label="Foto pertama">←</button><button data-photo="1" aria-label="Foto kedua">→</button></div><p class="detail-description"></p><dl class="detail-specs"></dl><div class="detail-foot"><del></del><strong class="detail-price"></strong><button class="btn btn-primary detail-cart">Tambah ke Keranjang</button></div></dialog>
 
   <!-- Navigation Bar -->
   <nav class="topbar">
     <div class="topbar-inner">
-      <div class="topbar-brand" onclick="FLApp.navigate('katalog')">
-        FINGERLAB<span>.ID</span>
-      </div>
-      <div class="topbar-nav">
+      <button type="button" class="topbar-brand" onclick="FLApp.navigate('katalog')"><img src="Sarung Jmepol Website/Logo Sarjem Custome Lucky.png" alt=""> SARJEM CUSTOME <span>LUCKY</span></button>
+      <div class="topbar-nav glass-group">
         <button type="button" class="nav-link active" data-nav="katalog" onclick="FLApp.navigate('katalog')">Katalog</button>
+        <button type="button" class="nav-link" data-nav="favorit" onclick="FLApp.navigate('favorit')">Favorit</button>
         <button type="button" class="nav-link" data-nav="cart" onclick="FLApp.navigate('cart')">
           Keranjang <span class="cart-badge" id="nav-cart-count">0</span>
         </button>
         <button type="button" class="nav-link" data-nav="history" onclick="FLApp.navigate('history')">Riwayat Transaksi</button>
-        <button type="button" class="nav-link sim-nav" data-nav="simulator" onclick="FLApp.navigate('simulator')">Simulator QRIS</button>
       </div>
     </div>
   </nav>
 
   <!-- ==================== VIEW: KATALOG ==================== -->
   <div id="view-katalog">
-    <header class="site-header">
-      <div class="container header-inner">
-        <div class="brand">
-          <div class="brand-mark" aria-hidden="true">FL</div>
-          <div>
-            <h1 class="brand-title">FINGERLAB<span>.ID</span></h1>
-            <p class="brand-sub">Esports Mobile Touch Peripherals</p>
-          </div>
-        </div>
-
-        <div class="header-meta">
-          <span>V4 Flagship &bull; V2 Edition &bull; Silver Fiber &bull; Pro Pack</span>
-          <div class="official-badge">
-            <span class="official-dot"></span>
-            Official Store Catalog
-          </div>
-        </div>
-      </div>
-    </header>
-
-    <section class="hero-banner">
-      <div class="container hero-grid">
-        <div>
-          <span class="hero-kicker">Katalog Produk 2025 &mdash; Competitive Gear</span>
-          <h2 class="hero-heading">Presisi Maksimal.<br>Zero Sweat. Siap Turnamen.</h2>
-          <p class="hero-text">
-            Sarung jempol gaming berstandar turnamen dengan rajutan serat konduktif 18-jarum. Mengurangi gesekan layar, mencegah ghost touch, dan menjaga akurasi bidikan tetap konsisten.
-          </p>
-          <div class="hero-highlights">
-            <div class="highlight-item">
-              <strong>0.26 mm</strong>
-              <span>Ketebalan Ultra-Tipis</span>
-            </div>
-            <div class="highlight-item">
-              <strong>24-Needle</strong>
-              <span>Kerapatan Rajutan</span>
-            </div>
-            <div class="highlight-item">
-              <strong>30 Hari</strong>
-              <span>Garansi Jahitan</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-showcase">
-          <div class="hero-showcase-imgs">
-            <img src="Sarung Jmepol Website/sarjem v4 galaxy.jpg" alt="Sarung Jempol Unggulan 1" onerror="handleImgFallback(this, 'sarjem v4 galaxy.jpg')">
-            <img src="Sarung Jmepol Website/sarjem v4 emas.jpg" alt="Sarung Jempol Unggulan 2" onerror="handleImgFallback(this, 'sarjem v4 emas.jpg')">
-          </div>
-          <span class="showcase-caption">Koleksi Unggulan &mdash; Seri V4 Flagship &amp; Turnamen</span>
-        </div>
-      </div>
-    </section>
+<header class="collection container"><div class="mast"><div class="mast-brand"><img src="Sarung Jmepol Website/Logo Sarjem Custome Lucky.png" alt=""><p>SARJEM CUSTOME LUCKY<span>ESPORT MOBILE THUMB SLEEVES</span></p></div><h1>Koleksi unggulan</h1></div><div class="duo"><a class="feature glass" href="#product-SL-V5-03"><img src="Sarung Jmepol Website/sarjem v5 frost fire.png" alt="Sarung jempol Frost Fire"><div><small>SARJEM CUSTOME LUCKY V5</small><h2>Frost Fire</h2></div><span aria-hidden="true">↘</span></a><a class="feature glass" href="#product-SL-V5-10"><img src="Sarung Jmepol Website/sarjem v5 soft galaxy.png" alt="Sarung jempol Soft Galaxy"><div><small>SARJEM CUSTOME LUCKY V5</small><h2>Soft Galaxy</h2></div><span aria-hidden="true">↘</span></a></div><div class="feature-tools"><span class="feature-number">01 / 02</span><button data-slide="-1" aria-label="Unggulan sebelumnya">←</button><button class="feature-pause">Jeda</button><button data-slide="1" aria-label="Unggulan berikutnya">→</button></div></header>
 
     <main class="container main-section">
       <div class="catalog-toolbar">
         <div>
           <h2 class="section-title">Katalog Produk</h2>
-          <p class="section-desc">Daftar lengkap 32 varian sarung jempol gaming beserta spesifikasi teknis dan harga resmi.</p>
+          <p class="section-desc">Daftar lengkap 32 varian sarung jempol gaming dari seri v5, v4, v2, dan Silver Fiber.</p>
         </div>
         <div class="catalog-meta" id="catalog-count">Menampilkan 32 Produk</div>
       </div>
 
       <section class="product-grid" id="product-grid" aria-label="Daftar Produk Sarung Jempol"></section>
 
+      <nav id="catalog-pages" aria-label="Halaman katalog" hidden></nav>
       <section class="spec-table-section" aria-label="Panduan Perbandingan Material">
         <div class="spec-table-header">
           <h2 class="section-title">Panduan Pemilihan Material</h2>
@@ -1473,10 +1479,10 @@
     <header class="page-hero">
       <span class="hero-kicker">Langkah 3 dari 3 &bull; Pembayaran QRIS</span>
       <h1>Pembayaran QRIS</h1>
-      <p>Scan kode QRIS di bawah ini menggunakan aplikasi mobile banking atau e-wallet Anda untuk menyelesaikan pesanan.</p>
+      <p>Status simulasi QRIS diperbarui setelah owner memeriksa transaksi.</p>
     </header>
     <main class="page-container narrow">
-      <div id="payment-root"></div>
+      <div id="payment-root" aria-live="polite"></div>
     </main>
   </div>
 
@@ -1485,7 +1491,7 @@
     <header class="page-hero">
       <span class="hero-kicker">Konfirmasi Pesanan</span>
       <h1>Terima Kasih atas Pesanan Anda</h1>
-      <p>Berikut adalah ringkasan struk dan status pembayaran pesanan Anda di FINGERLAB.ID.</p>
+      <p>Berikut adalah ringkasan struk dan status pembayaran pesanan Anda di SARJEM CUSTOME LUCKY.</p>
     </header>
     <main class="page-container narrow">
       <div id="thankyou-root"></div>
@@ -1504,36 +1510,18 @@
     </main>
   </div>
 
-  <!-- ==================== VIEW: QRIS SIMULATOR ==================== -->
-  <div id="view-simulator" class="hidden">
-    <header class="page-hero">
-      <span class="hero-kicker">Live Sync Simulator</span>
-      <h1>Simulator Approve QRIS</h1>
-      <p>Approve atau tolak transaksi QRIS FINGERLAB.ID secara realtime (sinkron antar tab).</p>
-    </header>
-    <main class="page-container narrow">
-      <div id="simulator-root"></div>
-      <div id="simulator-log" style="margin-top:16px; font-size:0.8rem; color:var(--ink-muted); text-align:center;"></div>
-    </main>
-  </div>
-
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4>FINGERLAB.ID</h4>
+          <h4 class="footer-brand"><img src="Sarung Jmepol Website/Logo Sarjem Custome Lucky.png" alt=""> SARJEM CUSTOME LUCKY</h4>
           <p>
             Distributor dan produsen aksesoris sentuh mobile gaming di Indonesia. Seluruh produk melalui tahap pengecekan kerapatan rajut sebelum dikemas.
           </p>
         </div>
         <div class="footer-col">
-          <h4>Alamat Gudang</h4>
-          <p>
-            Ruko Niaga Cempaka Mas Blok D-14<br>
-            Kemayoran, Jakarta Pusat 10640<br>
-            Indonesia
-          </p>
+          <h4>Alamat Perusahaan</h4><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Jl.+Manyar+Kertoarjo%2C+Surabaya" target="_blank" rel="noopener noreferrer">Jl. Manyar Kertoarjo, Kota Surabaya ↗</a></p>
         </div>
         <div class="footer-col">
           <h4>Jam Operasional</h4>
@@ -1544,21 +1532,13 @@
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Dukungan Pembayaran &amp; Kurir</h4>
-          <div class="payment-badges">
-            <span class="pay-chip">QRIS</span>
-            <span class="pay-chip">BCA</span>
-            <span class="pay-chip">MANDIRI</span>
-            <span class="pay-chip">JNE</span>
-            <span class="pay-chip">J&amp;T</span>
-            <span class="pay-chip">SICEPAT</span>
-          </div>
+          <h4>Media Sosial</h4><div class="socials glass-group"><a href="https://tiktok.com/@luckygamingreborn?_t=8hxDz4M7mmw&amp;_r=1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15 2h3c.3 2.6 1.9 4.4 4 4.8v3.4a9 9 0 0 1-4-1.4v7a7 7 0 1 1-7-7v3.5a3.5 3.5 0 1 0 3.6 3.5V2z"/></svg>TikTok</a><a href="https://instagram.com/luckygaming_999?igshid=OGQ5ZDc2ODk2ZA==" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>Instagram</a><a href="https://www.youtube.com/@Luckyyyzzz" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="#ff0033"/><path d="m10 8 6 4-6 4z" fill="white"/></svg>YouTube</a></div>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span id="year"></span> PT Fingerlab Aksesoris Indonesia. Seluruh hak cipta dilindungi.</span>
-        <span>Simulasi Pemesanan &amp; Pembayaran QRIS</span>
+        <span>&copy; <span id="year"></span> SARJEM CUSTOME LUCKY. Seluruh hak cipta dilindungi.</span>
+        
       </div>
     </div>
   </footer>
@@ -1587,41 +1567,38 @@
       const CHANNEL_NAME = "fingerlab_realtime_v1";
 
       const catalogData = [
-        { img: "Sarung Jmepol Website/sarjem v4 galaxy.jpg", sku: "FL-001", series: "Seri V4 Flagship", name: "FingerLab V4 — Galaxy Nebula", summary: "Seri flagship V4 motif galaxy dengan rajutan ultra-tipis 0.26 mm dan sensitivitas sentuh maksimal.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Tin Box", priceNum: 43000, price: "Rp 43.000", oldPrice: "Rp 55.000", discount: "-22%", rating: "5.0", sold: "2,4rb terjual", badge: "Terlaris V4", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v4 hitam.jpg", sku: "FL-002", series: "Seri V4 Flagship", name: "FingerLab V4 — Stealth Black", summary: "Desain V4 serba hitam dengan teknologi anti-gulung pada pangkal jari dan akurasi micro-aim tinggi.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39000, price: "Rp 39.000", oldPrice: null, discount: null, rating: "4.9", sold: "1,9rb terjual", badge: "Flagship V4", isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 emas.jpg", sku: "FL-003", series: "Seri V4 Flagship", name: "FingerLab V4 — Championship Gold", summary: "Edisi turnamen V4 aksen emas dengan konduktivitas penuh 360 derajat untuk gaya grip claw maupun thumb.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 41000, price: "Rp 41.000", oldPrice: "Rp 50.000", discount: "-18%", rating: "5.0", sold: "1,5rb terjual", badge: "Pro Grade", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v4 merah.jpg", sku: "FL-004", series: "Seri V4 Flagship", name: "FingerLab V4 — Crimson Flare", summary: "Varian merah menyala generasi V4 untuk pergerakan flick cepat dan respons layar 144Hz tanpa delay.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39000, price: "Rp 39.000", oldPrice: null, discount: null, rating: "4.9", sold: "1,1rb terjual", badge: "144Hz Ready", isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 biru.jpg", sku: "FL-005", series: "Seri V4 Flagship", name: "FingerLab V4 — Cyber Blue", summary: "Rajutan V4 warna biru elektrik dengan serat anti-keringat untuk sesi push rank kompetitif.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39000, price: "Rp 39.000", oldPrice: null, discount: null, rating: "4.8", sold: "920 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 hijau.jpg", sku: "FL-006", series: "Seri V4 Flagship", name: "FingerLab V4 — Venom Green", summary: "Edisi hijau neon V4 dengan kelenturan manset presisi yang nyaman dipakai berjam-jam.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39000, price: "Rp 39.000", oldPrice: null, discount: null, rating: "4.8", sold: "780 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 oren.jpg", sku: "FL-007", series: "Seri V4 Flagship", name: "FingerLab V4 — Blazing Orange", summary: "Seri V4 warna oranye dengan daya tahan gesekan tinggi pada tempered glass maupun layar matte.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39000, price: "Rp 39.000", oldPrice: "Rp 48.000", discount: "-19%", rating: "4.9", sold: "850 terjual", badge: "Promo", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v4 pink.jpg", sku: "FL-008", series: "Seri V4 Flagship", name: "FingerLab V4 — Neon Rose", summary: "Kombinasi warna pink cerah dengan tekstur rajutan mulus tanpa jahitan sambungan di ujung jari.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39000, price: "Rp 39.000", oldPrice: null, discount: null, rating: "4.9", sold: "960 terjual", badge: "Rilis Baru", isPromo: false },
-
-        { img: "Sarung Jmepol Website/sarjem v2 emas.jpg", sku: "FL-009", series: "Seri V2 Edition", name: "FingerLab V2 — Royal Gold", summary: "Generasi V2 edisi emas dengan manset pengunci elastis agar tidak mudah bergeser saat bermain intens.", material: "Silver Copper V2", thickness: "0.29 mm", pack: "2 Pcs + Box", priceNum: 34000, price: "Rp 34.000", oldPrice: "Rp 42.000", discount: "-19%", rating: "4.9", sold: "1,3rb terjual", badge: "Edisi V2", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v2 biru.jpg", sku: "FL-010", series: "Seri V2 Edition", name: "FingerLab V2 — Cobalt Blue", summary: "Peningkatan kerapatan rajut V2 warna biru kobalt yang meminimalkan gesekan di segala kondisi.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 31000, price: "Rp 31.000", oldPrice: null, discount: null, rating: "4.8", sold: "740 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v2 merah.jpg", sku: "FL-011", series: "Seri V2 Edition", name: "FingerLab V2 — Scarlet Red", summary: "Varian merah V2 dengan keseimbangan kecepatan glide dan kontrol recoil untuk game FPS dan MOBA.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 31000, price: "Rp 31.000", oldPrice: null, discount: null, rating: "4.8", sold: "690 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v2 hijau.jpg", sku: "FL-012", series: "Seri V2 Edition", name: "FingerLab V2 — Emerald Green", summary: "Struktur rajut berpori V2 warna hijau yang menjaga sirkulasi udara tetap sejuk di ujung jari.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 31000, price: "Rp 31.000", oldPrice: "Rp 38.000", discount: "-18%", rating: "4.7", sold: "580 terjual", badge: "Hemat", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v2 ungu.jpg", sku: "FL-013", series: "Seri V2 Edition", name: "FingerLab V2 — Violet Storm", summary: "Varian ungu V2 dengan daya tahan rajutan tinggi dan dapat dicuci ulang tanpa mengurangi konduktivitas.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 31000, price: "Rp 31.000", oldPrice: null, discount: null, rating: "4.8", sold: "610 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v2 pink.jpg", sku: "FL-014", series: "Seri V2 Edition", name: "FingerLab V2 — Sakura Pink", summary: "Kombinasi warna pink pastel V2 dengan serat konduktif halus yang lembut dan nyaman di kulit.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 31000, price: "Rp 31.000", oldPrice: null, discount: null, rating: "4.9", sold: "820 terjual", badge: "Favorit", isPromo: false },
-
-        { img: "Sarung Jmepol Website/sarjem silver fiber hitam.jpg", sku: "FL-015", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Obsidian Black", summary: "Varian hitam klasik dengan rajutan 100% serat perak konduktif 24-jarum untuk kontrol presisi.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs + Pouch", priceNum: 28000, price: "Rp 28.000", oldPrice: "Rp 35.000", discount: "-20%", rating: "4.9", sold: "2,1rb terjual", badge: "Best Seller", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem silver fiber biru.jpg", sku: "FL-016", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Electric Blue", summary: "Rajutan serat perak warna biru elektrik, anti-keringat dan responsif di seluruh permukaan layar.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs + Pouch", priceNum: 28000, price: "Rp 28.000", oldPrice: null, discount: null, rating: "4.8", sold: "940 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem silver fiber merah.jpg", sku: "FL-017", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Crimson Red", summary: "Edisi merah crimson dengan konduktivitas tinggi untuk pergerakan cepat tanpa ghost touch.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs + Pouch", priceNum: 28000, price: "Rp 28.000", oldPrice: null, discount: null, rating: "4.9", sold: "870 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem silver fiber hijau.jpg", sku: "FL-018", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Neon Green", summary: "Desain ergonomis dengan serat perak elastis warna hijau neon yang pas di berbagai ukuran jari.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 26000, price: "Rp 26.000", oldPrice: null, discount: null, rating: "4.8", sold: "630 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem silver fiber kuning.jpg", sku: "FL-019", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Solar Yellow", summary: "Varian kuning cerah dengan daya serap keringat tinggi untuk kenyamanan bermain jangka panjang.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 26000, price: "Rp 26.000", oldPrice: "Rp 32.000", discount: "-19%", rating: "4.8", sold: "550 terjual", badge: "Promo", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem silver fiber oren.jpg", sku: "FL-020", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Sunset Orange", summary: "Serat perak konduktif warna oranye dengan tenunan rapat yang menahan minyak dari ujung jari.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 26000, price: "Rp 26.000", oldPrice: null, discount: null, rating: "4.7", sold: "490 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem silver fiber ungu.jpg", sku: "FL-021", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Phantom Purple", summary: "Warna ungu elegan dengan jahitan tepi halus yang tidak meninggalkan bekas tekanan di jari.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 26000, price: "Rp 26.000", oldPrice: null, discount: null, rating: "4.8", sold: "520 terjual", badge: null, isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem silver fiber pink.jpg", sku: "FL-022", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Rose Pink", summary: "Varian pink serat perak ringan dengan kelenturan tinggi untuk penggunaan harian maupun kasual.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 26000, price: "Rp 26.000", oldPrice: null, discount: null, rating: "4.9", sold: "710 terjual", badge: null, isPromo: false },
-
-        { img: "Sarung Jmepol Website/sarjem v4 galaxy.jpg", sku: "FL-023", series: "Seri V4 Flagship", name: "FingerLab V4 — Galaxy Nebula (4-Finger Set)", summary: "Paket 4 jari (jempol dan telunjuk) seri V4 Galaxy Nebula untuk kontrol claw grip profesional.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "4 Pcs + Pouch", priceNum: 75000, price: "Rp 75.000", oldPrice: "Rp 95.000", discount: "-21%", rating: "5.0", sold: "640 terjual", badge: "4-Finger Set", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v4 hitam.jpg", sku: "FL-024", series: "Seri V4 Flagship", name: "FingerLab V4 — Stealth Black (4-Finger Set)", summary: "Set lengkap 4 jari warna Stealth Black V4 untuk akurasi tombol tembak dan scope tanpa selip.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "4 Pcs + Pouch", priceNum: 72000, price: "Rp 72.000", oldPrice: null, discount: null, rating: "4.9", sold: "530 terjual", badge: "4-Finger Set", isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 emas.jpg", sku: "FL-025", series: "Seri V4 Flagship", name: "FingerLab V4 — Championship Gold (Tin Box)", summary: "Edisi kolektor V4 Gold dilengkapi kotak penyimpanan logam eksklusif anti-penyok.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Tin Box", priceNum: 48000, price: "Rp 48.000", oldPrice: null, discount: null, rating: "5.0", sold: "470 terjual", badge: "Collector Box", isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 merah.jpg", sku: "FL-026", series: "Seri V4 Flagship", name: "FingerLab V4 — Crimson Flare (Duo Pack)", summary: "Paket hemat 2 pasang (4 pcs) V4 Crimson Flare untuk cadangan latihan maupun turnamen.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "4 Pcs + Box", priceNum: 69000, price: "Rp 69.000", oldPrice: "Rp 85.000", discount: "-19%", rating: "4.9", sold: "420 terjual", badge: "Duo Pack", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v4 biru.jpg", sku: "FL-027", series: "Seri V4 Flagship", name: "FingerLab V4 — Cyber Blue (6-Finger Tablet)", summary: "Paket 6 jari seri V4 Cyber Blue khusus pemain iPad dan tablet layar lebar kompetitif.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "6 Pcs + Pouch", priceNum: 99000, price: "Rp 99.000", oldPrice: null, discount: null, rating: "4.9", sold: "310 terjual", badge: "Tablet Pro", isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 hijau.jpg", sku: "FL-028", series: "Seri V4 Flagship", name: "FingerLab V4 — Venom Green (Duo Pack)", summary: "Paket 2 pasang V4 Venom Green dengan serat elastis yang tahan tarikan dan tidak mudah melar.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "4 Pcs + Box", priceNum: 69000, price: "Rp 69.000", oldPrice: null, discount: null, rating: "4.8", sold: "360 terjual", badge: "Duo Pack", isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 oren.jpg", sku: "FL-029", series: "Seri V4 Flagship", name: "FingerLab V4 — Blazing Orange (XL Fit)", summary: "Ukuran khusus jari lebih besar pada seri V4 Blazing Orange agar tetap nyaman tanpa menekan sirkulasi.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 42000, price: "Rp 42.000", oldPrice: null, discount: null, rating: "4.9", sold: "390 terjual", badge: "XL Fit", isPromo: false },
-        { img: "Sarung Jmepol Website/sarjem v4 pink.jpg", sku: "FL-030", series: "Seri V4 Flagship", name: "FingerLab V4 — Neon Rose (Couple Pack)", summary: "Paket berisi 2 pasang V4 Neon Rose lengkap dengan kotak penyimpanan praktis untuk dibawa bepergian.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "4 Pcs + Box", priceNum: 69000, price: "Rp 69.000", oldPrice: "Rp 85.000", discount: "-19%", rating: "5.0", sold: "480 terjual", badge: "Paket Hemat", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v2 emas.jpg", sku: "FL-031", series: "Seri V2 Edition", name: "FingerLab V2 — Royal Gold (Team Pack 6 Pcs)", summary: "Paket tim berisi 3 pasang (6 pcs) seri V2 Royal Gold lengkap dengan kotak penyimpanan logam.", material: "Silver Copper V2", thickness: "0.29 mm", pack: "6 Pcs + Tin Box", priceNum: 89000, price: "Rp 89.000", oldPrice: "Rp 115.000", discount: "-23%", rating: "5.0", sold: "590 terjual", badge: "Team Pack", isPromo: true },
-        { img: "Sarung Jmepol Website/sarjem v2 biru.jpg", sku: "FL-032", series: "Seri V2 Edition", name: "FingerLab V2 — Cobalt Blue (Starter Bundle 10 Pcs)", summary: "Paket stok lengkap 5 pasang (10 pcs) seri V2 Cobalt Blue untuk kebutuhan latihan harian tim esports.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "10 Pcs + Case", priceNum: 135000, price: "Rp 135.000", oldPrice: "Rp 175.000", discount: "-23%", rating: "5.0", sold: "440 terjual", badge: "Best Value", isPromo: true }
+        { img: "Sarung Jmepol Website/sarjem v5 cosmic glass.png", handImg: "Sarung Jmepol Website/sarjem v5 cosmic glass hand.png", sku: "SL-V5-01", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Cosmic Glass", summary: "Sarung jempol gaming seri v5 dengan motif Cosmic Glass.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 emerald rose.png", handImg: "Sarung Jmepol Website/sarjem v5 emerald rose hand.png", sku: "SL-V5-02", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Emerald Rose", summary: "Sarung jempol gaming seri v5 dengan motif Emerald Rose.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 frost fire.png", handImg: "Sarung Jmepol Website/sarjem v5 frost fire hand.png", sku: "SL-V5-03", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Frost Fire", summary: "Sarung jempol gaming seri v5 dengan motif Frost Fire.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 glittering aeroblack.png", handImg: "Sarung Jmepol Website/sarjem v5 glittering aeroblack hand.png", sku: "SL-V5-04", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Glittering Aeroblack", summary: "Sarung jempol gaming seri v5 dengan motif Glittering Aeroblack.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 glittering aurora.png", handImg: "Sarung Jmepol Website/sarjem v5 glittering aurora hand.png", sku: "SL-V5-05", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Glittering Aurora", summary: "Sarung jempol gaming seri v5 dengan motif Glittering Aurora.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 glittering neon.png", handImg: "Sarung Jmepol Website/sarjem v5 glittering neon hand.png", sku: "SL-V5-06", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Glittering Neon", summary: "Sarung jempol gaming seri v5 dengan motif Glittering Neon.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 glittering pink.png", handImg: "Sarung Jmepol Website/sarjem v5 glittering pink hand.png", sku: "SL-V5-07", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Glittering Pink", summary: "Sarung jempol gaming seri v5 dengan motif Glittering Pink.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 iridescent holographic.png", handImg: "Sarung Jmepol Website/sarjem v5 iridescent holographic hand.png", sku: "SL-V5-08", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Iridescent Holographic", summary: "Sarung jempol gaming seri v5 dengan motif Iridescent Holographic.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 obsidian volcano.png", handImg: "Sarung Jmepol Website/sarjem v5 obsidian volcano hand.png", sku: "SL-V5-09", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Obsidian Volcano", summary: "Sarung jempol gaming seri v5 dengan motif Obsidian Volcano.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v5 soft galaxy.png", handImg: "Sarung Jmepol Website/sarjem v5 soft galaxy hand.png", sku: "SL-V5-10", series: "Seri V5", name: "SARJEM CUSTOME LUCKY V5 - Soft Galaxy", summary: "Sarung jempol gaming seri v5 dengan motif Soft Galaxy.", pack: "Sarung jempol v5", priceNum: 49999, price: "Rp 49.999", oldPrice: "Rp 200.000", discount: "-75%", sold: "", rating: "", badge: "v5", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v4 galaxy nebula.jpg", handImg: "Sarung Jmepol Website/sarjem v4 galaxy nebula.png", sku: "FL-001", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Galaxy Nebula", summary: "Seri flagship V4 motif galaxy dengan rajutan ultra-tipis 0.26 mm dan sensitivitas sentuh maksimal.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Tin Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "5.0", sold: "2,4rb terjual", badge: "v4", isPromo: true },
+        { img: "Sarung Jmepol Website/sarjem v4 stealth black.jpg", handImg: "Sarung Jmepol Website/sarjem v4 stealth black.png", sku: "FL-002", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Stealth Black", summary: "Desain V4 serba hitam dengan teknologi anti-gulung pada pangkal jari dan akurasi micro-aim tinggi.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "4.9", sold: "1,9rb terjual", badge: "v4", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v4 championship gold.jpg", handImg: "Sarung Jmepol Website/sarjem v4 championship gold.png", sku: "FL-003", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Championship Gold", summary: "Edisi turnamen V4 aksen emas dengan konduktivitas penuh 360 derajat untuk gaya grip claw maupun thumb.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "5.0", sold: "1,5rb terjual", badge: "v4", isPromo: true },
+        { img: "Sarung Jmepol Website/sarjem v4 crimson flare.jpg", handImg: "Sarung Jmepol Website/sarjem v4 crimson flare.png", sku: "FL-004", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Crimson Flare", summary: "Varian merah menyala generasi V4 untuk pergerakan flick cepat dan respons layar 144Hz tanpa delay.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "4.9", sold: "1,1rb terjual", badge: "v4", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v4 cyber blue.jpg", handImg: "Sarung Jmepol Website/sarjem v4 cyber blue.png", sku: "FL-005", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Cyber Blue", summary: "Rajutan V4 warna biru elektrik dengan serat anti-keringat untuk sesi push rank kompetitif.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "4.8", sold: "920 terjual", badge: "v4", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v4 venom green.jpg", handImg: "Sarung Jmepol Website/sarjem v4 venom green.png", sku: "FL-006", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Venom Green", summary: "Edisi hijau neon V4 dengan kelenturan manset presisi yang nyaman dipakai berjam-jam.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "4.8", sold: "780 terjual", badge: "v4", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v4 blazing orange.jpg", handImg: "Sarung Jmepol Website/sarjem v4 blazing orange.png", sku: "FL-007", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Blazing Orange", summary: "Seri V4 warna oranye dengan daya tahan gesekan tinggi pada tempered glass maupun layar matte.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "4.9", sold: "850 terjual", badge: "v4", isPromo: true },
+        { img: "Sarung Jmepol Website/sarjem v4 neon rose.jpg", handImg: "Sarung Jmepol Website/sarjem v4 neon rose.png", sku: "FL-008", series: "Seri V4 Flagship", name: "SARJEM CUSTOME LUCKY V4 — Neon Rose", summary: "Kombinasi warna pink cerah dengan tekstur rajutan mulus tanpa jahitan sambungan di ujung jari.", material: "Nano Silver V4", thickness: "0.26 mm", pack: "2 Pcs + Box", priceNum: 39999, price: "Rp 39.999", oldPrice: "Rp 150.000", discount: "-73%", rating: "4.9", sold: "960 terjual", badge: "v4", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v2 royal gold.jpg", handImg: "Sarung Jmepol Website/sarjem v2 royal gold.png", sku: "FL-009", series: "Seri V2 Edition", name: "SARJEM CUSTOME LUCKY V2 — Royal Gold", summary: "Generasi V2 edisi emas dengan manset pengunci elastis agar tidak mudah bergeser saat bermain intens.", material: "Silver Copper V2", thickness: "0.29 mm", pack: "2 Pcs + Box", priceNum: 19999, price: "Rp 19.999", oldPrice: "Rp 100.000", discount: "-80%", rating: "4.9", sold: "1,3rb terjual", badge: "v2", isPromo: true },
+        { img: "Sarung Jmepol Website/sarjem v2 cobalt blue.jpg", handImg: "Sarung Jmepol Website/sarjem v2 cobalt blue.png", sku: "FL-010", series: "Seri V2 Edition", name: "SARJEM CUSTOME LUCKY V2 — Cobalt Blue", summary: "Peningkatan kerapatan rajut V2 warna biru kobalt yang meminimalkan gesekan di segala kondisi.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 19999, price: "Rp 19.999", oldPrice: "Rp 100.000", discount: "-80%", rating: "4.8", sold: "740 terjual", badge: "v2", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v2 scarlet red.jpg", handImg: "Sarung Jmepol Website/sarjem v2 scarlet red.png", sku: "FL-011", series: "Seri V2 Edition", name: "SARJEM CUSTOME LUCKY V2 — Scarlet Red", summary: "Varian merah V2 dengan keseimbangan kecepatan glide dan kontrol recoil untuk game FPS dan MOBA.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 19999, price: "Rp 19.999", oldPrice: "Rp 100.000", discount: "-80%", rating: "4.8", sold: "690 terjual", badge: "v2", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v2 emerald green.jpg", handImg: "Sarung Jmepol Website/sarjem v2 emerald green.png", sku: "FL-012", series: "Seri V2 Edition", name: "SARJEM CUSTOME LUCKY V2 — Emerald Green", summary: "Struktur rajut berpori V2 warna hijau yang menjaga sirkulasi udara tetap sejuk di ujung jari.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 19999, price: "Rp 19.999", oldPrice: "Rp 100.000", discount: "-80%", rating: "4.7", sold: "580 terjual", badge: "v2", isPromo: true },
+        { img: "Sarung Jmepol Website/sarjem v2 violet storm.jpg", handImg: "Sarung Jmepol Website/sarjem v2 violet storm.png", sku: "FL-013", series: "Seri V2 Edition", name: "SARJEM CUSTOME LUCKY V2 — Violet Storm", summary: "Varian ungu V2 dengan daya tahan rajutan tinggi dan dapat dicuci ulang tanpa mengurangi konduktivitas.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 19999, price: "Rp 19.999", oldPrice: "Rp 100.000", discount: "-80%", rating: "4.8", sold: "610 terjual", badge: "v2", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem v2 sakura pink.jpg", handImg: "Sarung Jmepol Website/sarjem v2 sakura pink.png", sku: "FL-014", series: "Seri V2 Edition", name: "SARJEM CUSTOME LUCKY V2 — Sakura Pink", summary: "Kombinasi warna pink pastel V2 dengan serat konduktif halus yang lembut dan nyaman di kulit.", material: "Silver Nylon V2", thickness: "0.29 mm", pack: "2 Pcs", priceNum: 19999, price: "Rp 19.999", oldPrice: "Rp 100.000", discount: "-80%", rating: "4.9", sold: "820 terjual", badge: "v2", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem silver fiber obsidian black.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber obsidian black.png", sku: "FL-015", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Obsidian Black", summary: "Varian hitam klasik dengan rajutan 100% serat perak konduktif 24-jarum untuk kontrol presisi.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs + Pouch", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.9", sold: "2,1rb terjual", badge: "Silver Fiber", isPromo: true },
+        { img: "Sarung Jmepol Website/sarjem silver fiber electric blue.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber electric blue.png", sku: "FL-016", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Electric Blue", summary: "Rajutan serat perak warna biru elektrik, anti-keringat dan responsif di seluruh permukaan layar.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs + Pouch", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.8", sold: "940 terjual", badge: "Silver Fiber", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem silver fiber crimson red.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber crimson red.png", sku: "FL-017", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Crimson Red", summary: "Edisi merah crimson dengan konduktivitas tinggi untuk pergerakan cepat tanpa ghost touch.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs + Pouch", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.9", sold: "870 terjual", badge: "Silver Fiber", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem silver fiber neon green.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber neon green.png", sku: "FL-018", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Neon Green", summary: "Desain ergonomis dengan serat perak elastis warna hijau neon yang pas di berbagai ukuran jari.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.8", sold: "630 terjual", badge: "Silver Fiber", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem silver fiber solar yellow.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber solar yellow.png", sku: "FL-019", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Solar Yellow", summary: "Varian kuning cerah dengan daya serap keringat tinggi untuk kenyamanan bermain jangka panjang.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.8", sold: "550 terjual", badge: "Silver Fiber", isPromo: true },
+        { img: "Sarung Jmepol Website/sarjem silver fiber sunset orange.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber sunset orange.png", sku: "FL-020", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Sunset Orange", summary: "Serat perak konduktif warna oranye dengan tenunan rapat yang menahan minyak dari ujung jari.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.7", sold: "490 terjual", badge: "Silver Fiber", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem silver fiber phantom purple.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber phantom purple.png", sku: "FL-021", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Phantom Purple", summary: "Warna ungu elegan dengan jahitan tepi halus yang tidak meninggalkan bekas tekanan di jari.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.8", sold: "520 terjual", badge: "Silver Fiber", isPromo: false },
+        { img: "Sarung Jmepol Website/sarjem silver fiber rose pink.jpg", handImg: "Sarung Jmepol Website/sarjem silver fiber rose pink.png", sku: "FL-022", series: "Seri Silver Fiber", name: "Silver Fiber Pro — Rose Pink", summary: "Varian pink serat perak ringan dengan kelenturan tinggi untuk penggunaan harian maupun kasual.", material: "Pure Silver Fiber", thickness: "0.30 mm", pack: "2 Pcs", priceNum: 14999, price: "Rp 14.999", oldPrice: "Rp 50.000", discount: "-70%", rating: "4.9", sold: "710 terjual", badge: "Silver Fiber", isPromo: false },
       ];
 
       let channel = null;
@@ -1668,7 +1645,11 @@
         try {
           const raw = localStorage.getItem(CART_KEY);
           const parsed = raw ? JSON.parse(raw) : [];
-          return Array.isArray(parsed) ? parsed : [];
+          if (!Array.isArray(parsed)) return [];
+          return parsed.map(item => {
+            const product = getProductById(item.id);
+            return product ? { ...item, hargaNum: product.priceNum, nama: product.name, gambar: product.img } : item;
+          });
         } catch (_) { return []; }
       }
 
@@ -1771,7 +1752,7 @@
           paymentMethod: "QRIS",
           qrisRef: "QRIS" + Date.now().toString().slice(-8),
           approvalRef: null,
-          shippingMethod: shipMethod === "pickup" ? "Ambil di Gudang (Kemayoran)" : "Kurir Reguler (JNE / J&T / SiCepat)",
+          shippingMethod: shipMethod === "pickup" ? "Ambil di Gudang (Jl. Manyar Kertoarjo, Surabaya)" : "Kurir Reguler (JNE / J&T / SiCepat)",
           customer: {
             nama: customer.nama,
             telepon: customer.telepon,
@@ -1801,23 +1782,6 @@
         return order;
       }
 
-      function updateOrderStatus(orderId, newStatus) {
-        const orders = getOrders();
-        const order = orders.find((o) => o.id === orderId);
-        if (!order) return null;
-
-        order.status = newStatus;
-        if (newStatus === "PAID") {
-          order.paidAt = new Date().toISOString();
-          order.approvalRef = "APR-" + Math.random().toString(36).substring(2, 8).toUpperCase();
-        } else if (newStatus === "REJECTED") {
-          order.rejectedAt = new Date().toISOString();
-        }
-        saveOrders(orders);
-        broadcastEvent("ORDER_STATUS_CHANGED", { orderId: order.id, status: newStatus });
-        return order;
-      }
-
       function renderStatusBadge(status) {
         if (status === "PAID") return '<span class="status-badge status-paid">&#10003; Paid / Lunas</span>';
         if (status === "REJECTED") return '<span class="status-badge status-rejected">&#10005; Ditolak</span>';
@@ -1830,7 +1794,7 @@
         const quiet = 16;
         const totalPx = size * cell + quiet * 2;
         let hash = 2166136261;
-        const text = String(seedText || "FINGERLAB-ID-QRIS");
+        const text = String(seedText || "SARJEM-LUCKY-QRIS");
         for (let i = 0; i < text.length; i++) {
           hash ^= text.charCodeAt(i);
           hash = Math.imul(hash, 16777619);
@@ -1926,10 +1890,10 @@
         if (orderId) activeOrderId = orderId;
         paymentPrevStatus = null;
 
-        const views = ["katalog", "cart", "checkout", "payment", "thankyou", "history", "simulator"];
+        const views = ["katalog", "cart", "checkout", "payment", "thankyou", "history"];
         views.forEach((v) => {
           const el = document.getElementById("view-" + v);
-          if (el) el.classList.toggle("hidden", v !== viewName);
+          if (el) el.classList.toggle("hidden", v !== (viewName === "favorit" ? "katalog" : viewName));
         });
 
         const navKey = (viewName === "checkout") ? "cart" : (viewName === "payment" || viewName === "thankyou") ? "history" : viewName;
@@ -1939,47 +1903,81 @@
 
         window.scrollTo({ top: 0, behavior: "smooth" });
         renderCurrentView();
+        schedule();
       }
 
       // ==================== RENDERERS ====================
+      const pageSize = 8;
+      const pageNumber = { katalog: 1, favorit: 1 };
+      const pager = document.getElementById("catalog-pages");
+      pager.addEventListener("click", event => {
+        const button = event.target.closest("[data-page]");
+        if (!button || button.disabled) return;
+        pageNumber[currentView] = Number(button.dataset.page);
+        renderCatalog();
+        const heading = document.querySelector(".catalog-toolbar h2");
+        heading.tabIndex = -1;
+        heading.focus({preventScroll:true});
+        heading.scrollIntoView({behavior:motion(),block:"start"});
+      });
+      function renderPager(page, total) {
+        pager.hidden = total < 2;
+        if (pager.hidden) { pager.replaceChildren(); return; }
+        const numberButtons = Array.from({length:total}, (_, i) => {
+          const n = i + 1;
+          return `<button data-page="${n}" aria-label="Halaman ${n}" ${page === n ? 'aria-current="page"' : ""}>${n}</button>`;
+        });
+        pager.innerHTML = [
+          `<button data-page="${page-1}" aria-label="Halaman sebelumnya" ${page===1?"disabled":""}>←</button>`,
+          ...numberButtons,
+          `<button data-page="${page+1}" aria-label="Halaman berikutnya" ${page===total?"disabled":""}>→</button>`
+        ].join("");
+      }
       function renderCatalog() {
         const grid = document.getElementById("product-grid");
         const countEl = document.getElementById("catalog-count");
-        if (countEl) countEl.textContent = `Menampilkan ${catalogData.length} Produk`;
+        const favorites = readList(favoritesKey);
+        const onlyFavorites = currentView === "favorit";
+        const products = onlyFavorites ? catalogData.filter(p => favorites.includes(p.sku)) : catalogData;
+        document.querySelector(".collection").hidden = onlyFavorites;
+        document.querySelector(".spec-table-section").hidden = onlyFavorites;
+        document.querySelector(".catalog-toolbar h2").textContent = onlyFavorites ? "Produk favorit" : "Katalog produk";
+        document.querySelector(".catalog-toolbar p").textContent = onlyFavorites ? "Varian yang kamu simpan dengan tombol hati." : "Jelajahi seri v5, v4, v2, dan Silver Fiber.";
+        const totalPages = Math.max(1, Math.ceil(products.length / pageSize));
+        const page = pageNumber[currentView] = Math.min(pageNumber[currentView], totalPages);
+        const start = (page - 1) * pageSize;
+        const visible = products.slice(start, start + pageSize);
+        renderPager(page, totalPages);
+        if (countEl) countEl.textContent = products.length ? `${start+1}–${start+visible.length} dari ${products.length} produk` : "0 produk";
         if (!grid) return;
 
         const cart = getCart();
-        grid.innerHTML = catalogData.map((item) => {
+        if (!products.length) { grid.innerHTML = "<p>Belum ada favorit. Ketuk hati pada produk yang kamu suka.</p>"; return; }
+        grid.innerHTML = visible.map((item) => {
           const fileName = item.img.split("/").pop();
           const badgeHTML = item.badge ? `<span class="badge-tag ${item.isPromo ? "badge-promo" : ""}">${escapeHtml(item.badge)}</span>` : "";
-          const oldPriceHTML = item.oldPrice ? `<div class="price-strike-row"><span class="price-old">${escapeHtml(item.oldPrice)}</span><span class="discount-pill">${escapeHtml(item.discount)}</span></div>` : "";
+          const oldPriceHTML = item.oldPrice ? `<div class="price-strike-row"><del class="price-old">${escapeHtml(item.oldPrice)}</del><span class="discount-pill">${escapeHtml(item.discount)}</span></div>` : "";
           const found = cart.find((c) => c.id === item.sku);
           const inCart = found ? found.qty : 0;
           const btnText = inCart > 0 ? `+ Tambah Lagi (${inCart} di keranjang)` : "+ Tambah ke Keranjang";
 
           return `
-            <article class="product-card">
+            <article class="product-card" data-product="${escapeHtml(item.sku)}" id="product-${escapeHtml(item.sku)}" tabindex="-1">
               <div class="product-thumb">
                 ${badgeHTML}
                 <img src="${escapeHtml(item.img)}" alt="${escapeHtml(item.name)}" onerror="handleImgFallback(this, '${escapeHtml(fileName)}')">
-                <span class="sku-label">${escapeHtml(item.sku)}</span>
+                <button class="fav-toggle" data-fav="${item.sku}" aria-pressed="${favorites.includes(item.sku)}" aria-label="Favorit: ${escapeHtml(item.name)}"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20 3.6 11.8C-1.3 6.2 6.4.4 12 6.4 17.6.4 25.3 6.2 20.4 11.8Z"/></svg></button>
               </div>
               <div class="product-info">
                 <span class="product-series">${escapeHtml(item.series)}</span>
-                <h3 class="product-title">${escapeHtml(item.name)}</h3>
+                <h3 class="product-title"><button type="button" aria-label="Detail ${escapeHtml(item.name)}">${escapeHtml(item.name.split(/\s+[—-]\s+/).pop())}</button></h3>
                 <p class="product-summary">${escapeHtml(item.summary)}</p>
-                <div class="spec-list">
-                  <div class="spec-item">Bahan: <strong>${escapeHtml(item.material)}</strong></div>
-                  <div class="spec-item">Tebal: <strong>${escapeHtml(item.thickness)}</strong></div>
-                  <div class="spec-item">Isi: <strong>${escapeHtml(item.pack)}</strong></div>
-                  <div class="spec-item">Stok: <strong>Tersedia</strong></div>
-                </div>
                 <div class="product-pricing">
                   <div class="price-block">${oldPriceHTML}<span class="price-now">${escapeHtml(item.price)}</span></div>
-                  <div class="sales-meta">
+                  ${item.rating ? `<div class="sales-meta">
                     <div class="sales-rating"><span class="star-icon">&#9733;</span><span>${escapeHtml(item.rating)}</span></div>
                     <span>${escapeHtml(item.sold)}</span>
-                  </div>
+                  </div>` : ""}
                 </div>
                 <button type="button" class="btn btn-primary btn-block btn-add-cart" data-id="${escapeHtml(item.sku)}" style="margin-top: 14px;">${btnText}</button>
               </div>
@@ -2088,7 +2086,7 @@
                   <label for="co-shipping">Metode Pengiriman</label>
                   <select id="co-shipping" class="form-control">
                     <option value="courier" ${shippingMethod === "courier" ? "selected" : ""}>Kurir Reguler JNE/J&amp;T/SiCepat (Rp 15.000)</option>
-                    <option value="pickup" ${shippingMethod === "pickup" ? "selected" : ""}>Ambil di Gudang Kemayoran (Gratis)</option>
+                    <option value="pickup" ${shippingMethod === "pickup" ? "selected" : ""}>Ambil di Gudang Jl. Manyar Kertoarjo, Surabaya (Gratis)</option>
                   </select>
                 </div>
               </div>
@@ -2103,8 +2101,8 @@
               <div class="panel-title" style="margin-top:24px;"><span>Metode Pembayaran</span></div>
               <div class="payment-option">
                 <div>
-                  <div class="payment-option-title">QRIS (Pembayaran Instan)</div>
-                  <div class="payment-option-desc">Bayar dengan scan kode QRIS melalui e-wallet atau mobile banking. Status diverifikasi otomatis secara realtime.</div>
+                  <div class="payment-option-title">QRIS (Simulasi)</div>
+                  <div class="payment-option-desc">Owner akan memeriksa dan mengonfirmasi simulasi pembayaran.</div>
                 </div>
                 <span class="status-badge status-paid">Aktif</span>
               </div>
@@ -2165,8 +2163,8 @@
 
         if (order.status === "PAID") {
           statusSection = `
-            <div class="realtime-banner paid">
-              <strong>&#10003; Pembayaran Berhasil (PAID)</strong><br>
+            <div role="status" class="realtime-banner paid">
+              <strong>&#10003; Transaksi sukses · Pembayaran disetujui</strong><br>
               Ref Approval: <code>${escapeHtml(order.approvalRef || "-")}</code> &bull; Waktu Lunas: ${escapeHtml(formatWaktu(order.paidAt))}
               ${prev === "PENDING" ? '<div style="margin-top:8px;">Mengalihkan secara otomatis dalam <strong id="redirect-sec">3</strong> detik...</div>' : ""}
             </div>
@@ -2176,8 +2174,8 @@
             </div>`;
         } else if (order.status === "REJECTED") {
           statusSection = `
-            <div class="realtime-banner rejected">
-              <strong>&#10005; Pembayaran Ditolak / Dibatalkan</strong><br>
+            <div role="status" class="realtime-banner rejected">
+              <strong>&#10005; Transaksi gagal · Pembayaran ditolak</strong><br>
               Waktu: ${escapeHtml(formatWaktu(order.rejectedAt))}
             </div>
             <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:18px;">
@@ -2186,13 +2184,11 @@
             </div>`;
         } else {
           statusSection = `
-            <div class="realtime-banner">
-              <strong>Menunggu Pembayaran</strong><br>
-              Klik tombol Simulator QRIS di bawah (atau buka di tab baru) untuk mensimulasikan pembayaran <strong>PAID</strong> secara realtime.
+            <div role="status" class="realtime-banner">
+              <strong>Menunggu konfirmasi owner</strong><br>
+              Halaman ini akan menampilkan hasil transaksi secara otomatis.
             </div>
             <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:18px;">
-              <a href="?sim=1&order=${encodeURIComponent(order.id)}" target="_blank" class="btn btn-primary">Buka Simulator QRIS (Tab Baru)</a>
-              <button type="button" class="btn btn-approve" onclick="FLApp.approveOrder('${escapeHtml(order.id)}', 'PAID')">Simulasi Approve Langsung</button>
               <button type="button" class="btn btn-outline" onclick="FLApp.navigate('history')">Riwayat Transaksi</button>
             </div>`;
         }
@@ -2213,7 +2209,7 @@
               <div style="font-size:0.84rem; color:var(--ink-secondary);">Total Pembayaran</div>
               <div class="qris-amount">${formatRupiah(order.grandTotal)}</div>
               <div class="qris-frame">
-                <div class="qris-header"><span class="qris-logo">QRIS</span><span>FINGERLAB.ID</span></div>
+                <div class="qris-header"><span class="qris-logo">QRIS</span><span>SARJEM CUSTOME LUCKY</span></div>
                 ${qrisSvg}
                 <div class="qris-nmid">NMID: ID1026000849210 &bull; Ref: ${escapeHtml(order.qrisRef)}</div>
               </div>
@@ -2260,16 +2256,16 @@
         activeOrderId = order.id;
 
         const bannerHtml = order.status === "PAID"
-          ? `<div class="realtime-banner paid" style="margin-top:0; margin-bottom:20px;">
+          ? `<div role="status" class="realtime-banner paid" style="margin-top:0; margin-bottom:20px;">
                <strong>&#10003; Pembayaran QRIS Lunas (PAID)</strong><br>
                Terima kasih, <strong>${escapeHtml(order.customer.nama)}</strong>! Pembayaran Anda telah diverifikasi pada ${escapeHtml(formatWaktu(order.paidAt))} (Ref: <code>${escapeHtml(order.approvalRef || "-")}</code>).
              </div>`
           : order.status === "REJECTED"
-          ? `<div class="realtime-banner rejected" style="margin-top:0; margin-bottom:20px;">
+          ? `<div role="status" class="realtime-banner rejected" style="margin-top:0; margin-bottom:20px;">
                <strong>&#10005; Pembayaran Ditolak</strong><br>
                Transaksi ini ditolak pada ${escapeHtml(formatWaktu(order.rejectedAt))}.
              </div>`
-          : `<div class="realtime-banner" style="margin-top:0; margin-bottom:20px;">
+          : `<div role="status" class="realtime-banner" style="margin-top:0; margin-bottom:20px;">
                <strong>Menunggu Pembayaran QRIS</strong><br>
                Status akan berubah otomatis menjadi <strong>PAID</strong> setelah di-approve.
                <a href="javascript:void(0)" onclick="FLApp.navigate('payment', '${escapeHtml(order.id)}')" style="text-decoration:underline; color:var(--accent-crimson); font-weight:700;">Kembali ke QRIS</a>
@@ -2326,7 +2322,8 @@
 
       function renderHistory() {
         const root = document.getElementById("history-root");
-        const orders = getOrders();
+        const hiddenIds = readList(hiddenOrdersKey);
+        const orders = getOrders().filter(o => !hiddenIds.includes(o.id));
         if (orders.length === 0) {
           root.innerHTML = `
             <div class="panel empty-state">
@@ -2357,7 +2354,7 @@
                   <td style="max-width:260px;">${itemsText}</td>
                   <td><div style="font-size:0.76rem; color:var(--ink-muted);">Sub: ${formatRupiah(o.subtotal)}</div><strong>${formatRupiah(o.grandTotal)}</strong></td>
                   <td>${renderStatusBadge(o.status)}${o.paidAt ? `<div style="font-size:0.72rem; color:var(--ink-muted); margin-top:4px;">${escapeHtml(formatWaktu(o.paidAt))}</div>` : ""}</td>
-                  <td style="white-space:nowrap;">${actionHtml}</td>
+                  <td style="white-space:nowrap;">${actionHtml} <button class="btn btn-danger-outline btn-sm history-delete" data-hide-order="${escapeHtml(o.id)}">Hapus</button></td>
                 </tr>`;
             }).join("");
 
@@ -2382,61 +2379,14 @@
           </section>`;
       }
 
-      function renderSimulator() {
-        const root = document.getElementById("simulator-root");
-        const orders = getOrders();
-        const pending = orders.filter((o) => o.status === "PENDING");
-        const processed = orders.filter((o) => o.status !== "PENDING");
-
-        if (activeOrderId) {
-          pending.sort((a, b) => (a.id === activeOrderId ? -1 : b.id === activeOrderId ? 1 : 0));
-        }
-
-        const pendingHtml = pending.length === 0
-          ? '<div class="panel empty-state"><p style="margin-bottom:0;">Tidak ada pembayaran QRIS yang menunggu approval.</p></div>'
-          : '<div class="sim-list">' + pending.map((o) => {
-              const isFocus = activeOrderId && o.id === activeOrderId;
-              return `
-                <div class="tx-card ${isFocus ? "highlight" : ""}">
-                  <div>
-                    <div style="font-family:monospace; font-weight:800;">${escapeHtml(o.id)}${isFocus ? " &bull; TARGET" : ""}</div>
-                    <div style="font-size:0.8rem; color:var(--ink-secondary);">${escapeHtml(o.customer.nama)} &bull; ${escapeHtml(o.qrisRef)} &bull; ${escapeHtml(formatWaktu(o.createdAt))}</div>
-                    <div style="font-size:1rem; font-weight:800; margin-top:4px;">${formatRupiah(o.grandTotal)}</div>
-                  </div>
-                  <div style="display:flex; gap:8px;">
-                    <button type="button" class="btn btn-approve btn-sm" onclick="FLApp.approveOrder('${escapeHtml(o.id)}', 'PAID')">Approve</button>
-                    <button type="button" class="btn btn-danger-outline btn-sm" onclick="FLApp.approveOrder('${escapeHtml(o.id)}', 'REJECTED')">Reject</button>
-                  </div>
-                </div>`;
-            }).join("") + '</div>';
-
-        const processedHtml = processed.length === 0
-          ? '<div class="panel empty-state"><p style="margin-bottom:0;">Belum ada transaksi yang diproses.</p></div>'
-          : '<div class="sim-list">' + processed.slice(0, 10).map((o) => `
-              <div class="tx-card">
-                <div>
-                  <div style="font-family:monospace; font-weight:700;">${escapeHtml(o.id)}</div>
-                  <div style="font-size:0.8rem; color:var(--ink-secondary);">${escapeHtml(o.customer.nama)} &bull; ${formatRupiah(o.grandTotal)}</div>
-                </div>
-                <div>${renderStatusBadge(o.status)}</div>
-              </div>`).join("") + '</div>';
-
-        root.innerHTML = `
-          <div class="sim-section-label">Menunggu Approval (${pending.length})</div>
-          ${pendingHtml}
-          <div class="sim-section-label">Baru Diproses (${processed.length})</div>
-          ${processedHtml}`;
-      }
-
       function renderCurrentView() {
         updateNavBadge();
-        if (currentView === "katalog") renderCatalog();
+        if (currentView === "katalog" || currentView === "favorit") renderCatalog();
         else if (currentView === "cart") renderCart();
         else if (currentView === "checkout") renderCheckout();
         else if (currentView === "payment") renderPayment();
         else if (currentView === "thankyou") renderThankYou();
         else if (currentView === "history") renderHistory();
-        else if (currentView === "simulator") renderSimulator();
       }
 
       // Event Delegation
@@ -2514,27 +2464,136 @@
         });
       }
 
-      window.FLApp = {
-        navigate: navigate,
-        approveOrder: function (orderId, status) {
-          updateOrderStatus(orderId, status);
-          const logEl = document.getElementById("simulator-log");
-          if (logEl) logEl.textContent = `Terkirim realtime: ${orderId} -> ${status} (${formatWaktu(new Date().toISOString())})`;
-          showToast(`Transaksi ${orderId} diubah ke ${status}`);
-          renderCurrentView();
-        }
-      };
+      window.FLApp = { navigate };
+
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const motion = () => reducedMotion.matches ? "instant" : "smooth";
+function readList(key) {
+  try { const value = JSON.parse(localStorage.getItem(key)); return Array.isArray(value) ? value : []; }
+  catch { return []; }
+}
+const favoritesKey = "sarjem_favorites";
+const hiddenOrdersKey = "sarjem_hidden_history";
+const detail = document.querySelector("#detail");
+function openDetail(item) {
+  const variant = item.name.split(/\s+[—-]\s+/).pop();
+  detail.querySelector(".detail-name").textContent = variant;
+  detail.querySelector(".detail-series").textContent = item.series;
+  detail.querySelector(".detail-description").textContent = item.summary;
+  detail.querySelector(".detail-price").textContent = item.price;
+  detail.querySelector("del").textContent = item.oldPrice;
+  detail.querySelector(".detail-cover").src = item.img;
+  detail.querySelector(".detail-cover").alt = item.name;
+  detail.querySelector(".detail-cart").onclick = () => {
+    addToCart(item.sku, 1); detail.close(); renderCatalog(); showToast(variant + " ditambahkan ke keranjang");
+  };
+  const specs = [["Seri",item.badge],["Varian",variant],["Material",item.material],["Ketebalan",item.thickness],["Hemat",formatRupiah(Number(item.oldPrice.replace(/\D/g,""))-item.priceNum)]];
+  detail.querySelector(".detail-specs").innerHTML=specs.filter(([,value])=>value).map(([label,value])=>"<div><dt>"+label+"</dt><dd>"+escapeHtml(value)+"</dd></div>").join("");
+  clearInterval(timer);
+  detail.querySelector(".photo-count").textContent="1 / 2";
+  const [productPhoto, handPhoto] = detail.querySelectorAll(".photo-slot img");
+  productPhoto.src = item.img;
+  productPhoto.alt = item.name + " — foto produk";
+  handPhoto.src = item.handImg;
+  handPhoto.alt = item.name + " — saat dipakai pada jempol";
+  detail.showModal();
+  detail.querySelector(".photo-track").scrollLeft = 0;
+}
+detail.querySelector(".close-detail").onclick = () => detail.close();
+detail.addEventListener("click", e => { if(e.target === detail) detail.close(); });
+const gallery = detail.querySelector(".photo-track");
+detail.querySelectorAll("[data-photo]").forEach(b => b.onclick = () =>
+  gallery.scrollTo({left: Number(b.dataset.photo)*gallery.clientWidth,behavior:motion()}));
+gallery.addEventListener("scroll", () => {
+  detail.querySelector(".photo-count").textContent = (gallery.scrollLeft > gallery.clientWidth/2 ? "2" : "1")+" / 2";
+});
+function toggleFavorite(sku) {
+  const ids = new Set(readList(favoritesKey));
+  if (ids.has(sku)) ids.delete(sku); else ids.add(sku);
+  localStorage.setItem(favoritesKey, JSON.stringify([...ids]));
+  renderCatalog();
+  document.querySelector('[data-fav="'+sku+'"]')?.focus({preventScroll:true});
+}
+document.querySelector("#product-grid").addEventListener("click", e => {
+  const fav = e.target.closest("[data-fav]");
+  if (fav) return toggleFavorite(fav.dataset.fav);
+  if (e.target.closest(".btn-add-cart")) return;
+  const card = e.target.closest("[data-product]");
+  if (card) openDetail(getProductById(card.dataset.product));
+});
+document.querySelector("#history-root").addEventListener("click", e => {
+  const button = e.target.closest("[data-hide-order]");
+  if (!button || !confirm("Hapus transaksi ini dari riwayat pembeli?")) return;
+  localStorage.setItem(hiddenOrdersKey,JSON.stringify([...new Set([...readList(hiddenOrdersKey),button.dataset.hideOrder])]));
+  renderHistory();
+});
+window.addEventListener("storage", e => {
+  if (e.key === favoritesKey && ["katalog","favorit"].includes(currentView)) renderCatalog();
+  if (e.key === hiddenOrdersKey && currentView === "history") renderHistory();
+});
+function installGlass(group) {
+  const indicator = document.createElement("i");
+  indicator.className = "glass-indicator";
+  group.prepend(indicator);
+  const target = e => e.target.closest("button,a");
+  function move(el) {
+    if (!el) { indicator.style.opacity = "0"; return; }
+    indicator.style.width = el.offsetWidth+"px"; indicator.style.height = el.offsetHeight+"px";
+    indicator.style.transform = "translate("+el.offsetLeft+"px,"+el.offsetTop+"px)";
+    indicator.style.opacity = "1";
+  }
+  function reset(){move(group.querySelector(":focus-visible") || group.querySelector(".active"));}
+  group.addEventListener("pointerover",e => { if(target(e))move(target(e)); });
+  group.addEventListener("pointerleave",reset);
+  group.addEventListener("focusin",e=>move(target(e)));
+  group.addEventListener("focusout",()=>requestAnimationFrame(reset));
+  new MutationObserver(reset).observe(group,{subtree:true,attributes:true,attributeFilter:["class"]});
+  new ResizeObserver(reset).observe(group);
+  reset();
+}
+document.querySelectorAll(".glass-group").forEach(installGlass);
+const rail = document.querySelector(".duo");
+const slides = [...rail.children];
+const pauseButton=document.querySelector(".feature-pause");
+let paused = reducedMotion.matches, hovered=false, timer;
+function slideIndex(){ return Math.round(rail.scrollLeft / Math.max(1,rail.clientWidth)); }
+function slideBy(n){rail.scrollTo({left:((slideIndex()+n+slides.length)%slides.length)*rail.clientWidth,behavior:motion()});}
+function schedule(){
+  clearInterval(timer);
+  pauseButton.textContent=paused?"Putar":"Jeda";
+  if(!paused && !hovered && !document.hidden && currentView==="katalog" && !detail.open && !rail.closest(".collection").contains(document.activeElement))
+    timer=setInterval(()=>slideBy(1),6500);
+}
+pauseButton.onclick=()=>{paused=!paused;schedule();};
+for(const b of document.querySelectorAll("[data-slide]"))b.onclick=()=>slideBy(Number(b.dataset.slide));
+rail.addEventListener("pointerenter",()=>{hovered=true;schedule()});
+rail.addEventListener("pointerleave",()=>{hovered=false;schedule()});
+rail.closest(".collection").addEventListener("focusin",()=>clearInterval(timer));
+rail.closest(".collection").addEventListener("focusout",()=>requestAnimationFrame(schedule));
+document.addEventListener("visibilitychange",schedule);
+detail.addEventListener("close",schedule);
+rail.addEventListener("scroll",()=>{document.querySelector(".feature-number").textContent="0"+(slideIndex()+1)+" / 02";});
+rail.addEventListener("click",e=>{
+ const a=e.target.closest(".feature"); if(!a)return;
+ e.preventDefault();
+ const targetId = a.hash.slice(1);
+ const index = catalogData.findIndex(item => "product-" + item.sku === targetId);
+ if (index < 0) return;
+ pageNumber.katalog = Math.floor(index / pageSize) + 1;
+ renderCatalog();
+ const card=document.getElementById(targetId);
+ if(card){card.focus({preventScroll:true});card.scrollIntoView({behavior:motion(),block:"center"});}
+});
+const sky=document.querySelector(".sky");
+let frame=0;
+function moveSky(){frame=0;sky.style.transform="translate3d(0,"+(-window.scrollY*.13%920)+"px,0)";}
+window.addEventListener("scroll",()=>{if(!reducedMotion.matches && !frame)frame=requestAnimationFrame(moveSky);},{passive:true});
 
       // Init
       const yearEl = document.getElementById("year");
       if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-      const urlParams = new URLSearchParams(window.location.search);
-      if (urlParams.get("sim") === "1") {
-        navigate("simulator", urlParams.get("order") || null);
-      } else {
-        navigate("katalog");
-      }
+      navigate("katalog");
     })();
   </script>
 </body>
